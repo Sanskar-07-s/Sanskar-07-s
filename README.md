@@ -61,9 +61,9 @@ A collection of responsive and functional web applications, focusing on clean UI
 
 <!-- START_SECTION:daily_tip -->
 ### 💡 Daily Dev Tip
-> The best way to get a project done faster is to start sooner.
+> Refactor early, refactor often.
 
-<p align="right"><i>Last updated: 2026-12-05 22:38:44</i></p>
+<p align="right"><i>Last updated: 2026-12-06 13:08:28</i></p>
 <!-- END_SECTION:daily_tip -->
 
 <div align="right">
